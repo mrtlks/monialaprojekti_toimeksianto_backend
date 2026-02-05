@@ -28,7 +28,7 @@
 4. Sovellus käynnistyy osoitteeseen http://localhost:8080
 
 ### API-endpoint -esimerkki
-•Hae suoritekorttipohjat: GET /api/taskCardTemplates
+• Hae suoritekorttipohjat: GET /api/taskCardTemplates
 
 ### Huom.
 - Projekti on keskeneräinen ja tarkoitettu jatkokehitykseen ja testaamiseen, ei tuotantokäyttöön. Projektia ei ole integroitu uusimman Digidens frontend -version kanssa.
